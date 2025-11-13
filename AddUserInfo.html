@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+        <title>Add User Info</title> 
+        <style>
+            .ccs_buttonStyle1 {
+                background-color: lightblue;
+                border: red;
+                border-radius: 25px;
+                color: black;
+                padding-left: 10px;
+                padding-right: 10px;
+                padding-top: 10px;  
+                padding-bottom: 10px;
+                text-align: center;
+                text-decoration: none;
+                display: inline-block;
+                font-size: 16px;
+                font-weight: bold;
+                margin: 4px 2px;
+                cursor: pointer;
+            }
+
+        </style>
+    </head>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    
+<h2>Add User Info</h2>
+<body bgcolor="lightgrey" >
+
+<form action="adduserinfo.php" method="post" target="_self">
+    <label for="fname">First Name:</label><br>
+    <input type="text" id="fname" name="fname" value=""><br>
+    <label for="lname">Last Name:</label><br>
+    <input type="text" id="lname" name="lname" value=""><br>
+    <label for="email">Email:</label><br>
+    <input type="text" id="email" name="email" value=""><br><br>
+    <input type="submit" name="adduser" id="adduser" value="Add User">
+</form>
+
+</body>
+</html> 
